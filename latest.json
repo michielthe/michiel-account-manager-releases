@@ -1,0 +1,6 @@
+{
+  "version": "0.9.3",
+  "file": "RobloxAccountManager_v0.9.3.zip",
+  "sha256": "e1775b3eb426a31da5334f24ce543b4d9550d8108245f92eee61b548fbdd846f",
+  "notes": "Auto join an toàn hơn, tách captcha và Facelock, gắn proxy cho từng acc, tự cập nhật."
+}
