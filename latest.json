@@ -1,6 +1,6 @@
 {
-  "version": "0.9.3.1",
-  "file": "RobloxAccountManager_v0.9.3.1.zip",
-  "sha256": "48f7341440dd67d2cef0e7ec1690fecf96b6f096df7cb67b682f11139fd0f480",
-  "notes": "Sửa lỗi báo proxy không có UDP dù proxy có UDP."
+  "version": "0.9.3.2",
+  "file": "RobloxAccountManager_v0.9.3.2.zip",
+  "sha256": "4ff5d3e6456daa6fc4b19aa33392fb787e793634e983e74d09954af95a0c38b7",
+  "notes": "Tắt Roblox còn chạy ngầm trước khi mở acc, để acc mới không dính acc cũ."
 }
