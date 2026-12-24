@@ -1,6 +1,6 @@
 {
-  "version": "0.9.3",
-  "file": "RobloxAccountManager_v0.9.3.zip",
-  "sha256": "e1775b3eb426a31da5334f24ce543b4d9550d8108245f92eee61b548fbdd846f",
-  "notes": "Auto join an toàn hơn, tách captcha và Facelock, gắn proxy cho từng acc, tự cập nhật."
+  "version": "0.9.3.1",
+  "file": "RobloxAccountManager_v0.9.3.1.zip",
+  "sha256": "48f7341440dd67d2cef0e7ec1690fecf96b6f096df7cb67b682f11139fd0f480",
+  "notes": "Sửa lỗi báo proxy không có UDP dù proxy có UDP."
 }
