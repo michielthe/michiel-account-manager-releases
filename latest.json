@@ -1,6 +1,6 @@
 {
-  "version": "0.9.3.2",
-  "file": "RobloxAccountManager_v0.9.3.2.zip",
-  "sha256": "4ff5d3e6456daa6fc4b19aa33392fb787e793634e983e74d09954af95a0c38b7",
-  "notes": "Tắt Roblox còn chạy ngầm trước khi mở acc, để acc mới không dính acc cũ."
+  "version": "0.9.3.3",
+  "file": "RobloxAccountManager_v0.9.3.3.zip",
+  "sha256": "4e89d5b1bbe687e181cf1bcdad9444399935a6ac87debaab6a7a6629b4d655f7",
+  "notes": "Sửa nhiều lỗi auto join và proxy, chờ acc có proxy lâu hơn, không thu nhỏ Roblox đang toàn màn hình, gộp acc trùng không mất lô và proxy."
 }
